@@ -13,7 +13,7 @@ Ward-Beck Systems sub-assembly SA14-330. A circuit-board assembly used inside mo
 
 ## Boards
 
-- `14-330`
+- [14-330](https://wardbecksystems.github.io/WBSps.ca/Engineering/PCB/14-330/)
 
 ## OrCAD
 
